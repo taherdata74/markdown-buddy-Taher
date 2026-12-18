@@ -1,0 +1,76 @@
+---
+title: "Stock Market Data Import – R Script Documentation"
+output: html_document
+---
+
+**AI Assistance Declaration:** I used ChatGPT for documentation structure, writing assistance and Markdown formatting. Prompts used: see Appendix; insert final prompts here before submission. Verification methods: manual review. All final calculations are done by myself. I am responsible for the accuracy and originality of this work.
+
+# 1. Purpose
+
+This document describes the proposed `load_stock_data.R` script for the BDA400 technical analysis project. It is prepared for Assignment 1 to establish documentation before the implementation required in Assignment 2.
+
+The script is intended to import synthetic stock market data, inspect its structure and validate its suitability for subsequent analysis. Statistical analysis and visualization are outside the scope of this individual script.
+
+# 2. Dependencies
+
+The initial script is intended to use base R for CSV import and inspection. The `quantmod` package is planned for historical market data acquisition in Assignment 2. R Markdown is used to render this documentation.
+
+# 3. Inputs
+
+The proposed input is `data/synthetic_stock_data.csv`, containing fictional stock observations.
+
+| Field | Description |
+| --- | --- |
+| Date | Trading date |
+| Symbol | Fictional stock identifier |
+| Open | Opening price |
+| High | Highest price |
+| Low | Lowest price |
+| Close | Closing price |
+| Volume | Trading volume |
+
+# 4. Data Acquisition
+
+Import the synthetic CSV file into an R data frame. No live market connection is required for Assignment 1.
+
+```{r import-data, eval=FALSE}
+# Insert your own tested CSV import code here.
+```
+
+# 5. Data Preparation
+
+Inspect the imported data frame, confirm the column names and check the data types. Prepare the date and numeric fields as needed.
+
+```{r prepare-data, eval=FALSE}
+# Insert your own tested data inspection and preparation code here.
+```
+
+# 6. Data Validation
+
+Check for missing values, unexpected column names, duplicate observations and inconsistent price ranges. Compare selected records with the original synthetic CSV file.
+
+```{r validate-data, eval=FALSE}
+# Insert your own tested validation code here.
+```
+
+# 7. Outputs
+
+The expected output is an imported and inspected stock data frame suitable for subsequent statistical analysis. Any detected data quality issues should be documented before analysis proceeds.
+
+```{r display-output, eval=FALSE}
+# Insert your own tested output display code here.
+```
+
+# 8. Future Development
+
+In Assignment 2, the import process will be extended to read ticker symbols from `portfolio.txt`, retrieve stock data using `quantmod` and organize the data for statistical analysis.
+
+# 9. Verification and AI Assistance Disclosure
+
+ChatGPT assisted with the document structure, section descriptions and code chunk formatting. The author must supply and test the actual R code, verify the synthetic data and knit this document in RStudio or Posit Cloud.
+
+- Exact prompts and key responses: see Appendix.
+- Manual verification and corrections: [record actual checks].
+- Knit status: [record actual result].
+
+The code chunks are currently non-executing placeholders (`eval=FALSE`). Replace them with your own verified code and enable evaluation where appropriate before final submission.
