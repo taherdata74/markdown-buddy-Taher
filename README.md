@@ -1,4 +1,4 @@
-**AI Assistance Declaration:** I used ChatGPT for documentation planning, drafting and Markdown formatting. Prompts used: see Appendix; insert final prompts here before submission. Verification methods: actual manual review and preview. All final calculations are done by myself. I am responsible for the accuracy and originality of this work.
+**AI Assistance Declaration:** I used ChatGPT for documentation planning, drafting and Markdown formatting. Verification methods: actual manual review and preview. All final calculations are done by myself. I am responsible for the accuracy and originality of this work.
 
 # Technical Analysis of Stock Market Data Using R
 
